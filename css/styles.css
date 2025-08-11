@@ -1,0 +1,401 @@
+body {
+    font-family: "poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* header */
+header {
+    background: url('../img/bg_smk04.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0 -90px;
+    background-attachment: fixed;
+    color: #fff;
+    padding: 0 20px;
+    text-align: center;
+    height: 100vh;
+}
+
+header img{
+    width: 8vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+}
+
+header h1 span {
+    color: #77CDFF;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.nav-links {
+    list-style-type: none;
+    padding: 0;
+    margin-left: 4%;
+}
+
+.nav-links li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover { 
+    color: #77CDFF;
+}
+
+.register-now {
+    background-color: #0D92F4;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.register-now:hover {
+    background-color: #1ba0ff;
+}
+
+.hero-section h1 {
+    font-size: 4em;
+    margin: 0;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+
+.hero-section {
+    margin-top: 13%;
+    padding: 0 13%;
+}
+
+/* about section */
+#about {
+    padding: 50px;
+    text-align: center;
+    background-color: #efefef;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.feature-item {
+    flex: 1;
+    padding: 10px 20px;
+    text-align: center;
+    margin: 15px 20px 30px;
+    background-color: #77CDFF;
+    border-radius: 15px;
+}
+
+.features .misi {
+    background-color: #48b2fe;
+}
+
+.feature-item ul {
+    text-align: left;
+}
+
+.feature-item p {
+    text-align: justify;
+}
+
+/* achievements section */
+#achievements {
+    color: #fff;
+    padding: 50px 50px 75px;
+    text-align: center;
+    background-color: #263545;
+}
+
+#achievements h1 {
+    font-size: 25px;
+}
+
+.prestasi-slider {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.prestasi-item {
+    position: relative;
+    background-color: #efefef;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.prestasi-item:hover {
+    transform: translateY(-5px);
+}
+
+.prestasi-item img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.hover-content {
+    color: #000;
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(239, 239, 239, 0.9);
+    transition: all 0.3s ease;
+}
+
+.prestasi-item:hover .hover-content {
+    bottom: 0;
+}
+
+/* location section */
+#location {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background-color: #0D92F4;
+}
+
+#location h1 {
+    font-size: 25px;
+}
+
+.card {
+    display: flex;
+    background-color: #77CDFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 80%;
+    max-width: 800px;
+}
+
+.card-map {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.card-map iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    border: none;
+}
+
+.card-info {
+    flex: 1;
+    margin-top: 20px;
+}
+
+/* proli section */ 
+#proli {
+    background-color: #efefef;
+    height: 55vh;
+    padding: 50px 110px 0;
+}
+
+#proli h1 {
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#proli img {
+    width: 70px;
+    margin-right: 20px;
+}
+
+.proli-item {
+    display: flex;
+    margin: 20px;
+    background-color: #77CDFF;
+    padding: 5px;
+    border-radius: 50px;
+    width: 32%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.proli-item:hover {
+    background-color: #48b2fe;
+}
+
+.proli-slider {
+    display: flex;
+    justify-content: center;
+}
+
+/* contact section */
+.contact {
+    background-color: #263545;
+    color: #fff;
+    padding: 50px 0 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact h1 {
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact .main input {
+    width: 330px;
+    height: 35px;
+    background-color: #263545;
+    border-radius: 5px;
+    border: 1px solid #fff;
+    margin-bottom: 10px;
+    padding: 5px 10px;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.contact .main input:hover {
+    background-color: #2c3e50;
+}
+
+.contact .main label {
+    line-height: 45px;
+    letter-spacing: 1px;
+}
+
+.contact .main form .name {
+    float: left;
+    margin-right: 20px;
+}
+
+.contact .main form .email {
+    float: left;
+}
+
+.contact .main form .clear {
+    clear: both;
+}
+
+.contact .main textarea {
+    width: 97%;
+    height: 200px;
+    background-color: #263545;
+    border-radius: 5px;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.contact .main textarea:hover {
+    background-color: #2c3e50;
+}
+
+.contact .main button.submit {
+    background-color: #fff;
+    letter-spacing: 1px;
+    padding: 9px 19px;
+    margin-right: 10px;
+    font-weight: 500;
+    border-radius: 5px;
+    border: 0;
+    outline: 0;
+    transition: .3s;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.contact .main button.submit:hover {
+    background-color: #263545;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.contact .main button.reset {
+    background-color: #2c3e50;
+    letter-spacing: 1px;
+    border: 1px solid #fff;
+    padding: 10px 20px;
+    font-weight: 500;
+    border-radius: 5px;
+    color: #fff;
+    outline: 0;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.contact .main button.reset:hover {
+    background-color: #263545;
+}
+
+/* footer */
+footer {
+    background-color: #021526;
+    color: white;
+    padding: 10px 0 0;
+    text-align: center;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-around;
+    margin: 60px 50px;
+}
+
+.company-info p {
+    margin: 5px 0;
+    text-align: left;
+}
+
+.footer-info .company-info {
+    margin-top: 10px;
+}
+
+.footer-links ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #77CDFF;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    padding: 2px;
+    background-color: #0D92F4;
+}
